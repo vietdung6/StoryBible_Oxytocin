@@ -1,59 +1,73 @@
-Cánh cửa hội trường khép lại sau lưng Minh. Tiếng cười và tiếng ghế xê dịch vẫn vọng ra từ bên trong. Một vài sinh viên đi ngang cúi đầu chào. Minh đáp lại bằng một cái gật nhẹ, không dừng bước.
+Cánh cửa hội trường khép lại sau lưng Minh. Tiếng cười nói và tiếng ghế xê dịch của sinh viên vẫn còn vọng ra từ bên trong. Một vài sinh viên đi ngang qua cúi đầu chào, Minh cũng gật đầu chào lại rồi tiếp tục đi về phía cầu thang.
 
-Rời khỏi LUCN, thành phố đã vào giờ tan tầm. Cách trường không xa có trạm tàu điện, nơi dòng người từ những tòa nhà hai bên đường bắt đầu đổ về. Minh đi cùng họ qua ngã tư, xuống cầu thang dẫn vào sảnh chờ. Tiếng loa thông báo vang trên đầu, lẫn trong tiếng bước chân vội vàng của đoàn người tấp nập. Minh mua vé, đi qua cổng rồi lên sân chờ vừa lúc tàu tới.
+Lúc Minh rời khỏi LUCN cũng là lúc thành phố bắt đầu vào giờ tan tầm. Cách trường không xa có một trạm tàu điện, nơi dòng người từ những tòa nhà hai bên đường đang đổ về mỗi lúc một đông. Minh đi cùng họ qua ngã tư rồi xuống cầu thang dẫn vào sảnh chờ của nhà ga. Tiếng loa thông báo hòa lẫn với tiếng bước chân vội vàng của những người đang tranh thủ cho kịp chuyến tàu về nhà.
 
-Cửa tàu mở. Minh đứng sang bên chờ những hành khách cuối cùng bước xuống rồi mới lên toa. Bên trong đã gần kín chỗ. Minh đi sâu vào trong, ngồi xuống cạnh một người đàn ông đang đặt túi ở giữa hai chân. Khi tàu chuyển bánh, Minh lấy cuốn sách yêu thích ra khỏi cặp.
+Minh mua vé, đi qua cổng soát vé rồi lên sân chờ vừa lúc tàu tới.
+
+Cửa tàu vừa mở, những hành khách đứng phía trước đã lục đục bước xuống. Minh đứng nép sang một bên, đợi đến khi những người cuối cùng ra khỏi toa mới bước lên tàu.
+
+Bên trong toa tàu lúc này đã gần kín chỗ. Minh tìm được một chỗ ngồi trống cạnh một người đàn ông đang đặt túi đồ giữa hai chân. Khi tàu bắt đầu chuyển bánh, Minh lấy cuốn sách yêu thích của mình ra khỏi cặp.
 
 Ngoài cửa kính, những dãy nhà chậm rãi lùi về phía sau.
 
-Người đàn ông bên cạnh ngồi khoanh tay, mắt hướng ra cửa kính. Một lúc sau, người ấy cúi xuống chỉnh lại chiếc túi giữa hai chân. Khi ngồi dậy, ánh mắt dừng trên cuốn sách đang mở.
+Người đàn ông ngồi bên cạnh ban đầu chỉ khoanh tay nhìn ra ngoài cửa kính. Một lúc sau, khi cúi xuống chỉnh lại chiếc túi giữa hai chân, người ấy vô tình nhìn thấy cuốn sách Minh đang đọc.
 
-Minh đọc hết trang, đưa ngón tay vào góc giấy. Người bên cạnh hơi nghiêng đầu, mắt vẫn dõi theo phần chữ phía dưới. Trang sách vừa nhấc lên, người ấy đã rướn thêm một chút rồi lập tức quay ra cửa kính khi Minh nhìn sang.
+Minh vừa đọc hết một trang, định đưa tay lật sang trang kế thì để ý thấy người bên cạnh hơi nghiêng đầu về phía mình. Khi Minh quay sang, người đàn ông lại nhìn ra ngoài cửa kính như thể chẳng có chuyện gì.
 
-Minh buông góc giấy. Sau đó đổi tay cầm, xoay cuốn sách để trang bên phải bớt khuất sau cẳng tay mình.
+Có lẽ người ấy vẫn chưa đọc hết.
 
-Tiếng bánh tàu chạy đều dưới sàn. Người đàn ông ngồi yên một lúc rồi lại cúi mắt xuống. Minh vẫn giữ nguyên trang sách, ngón tay đặt dọc theo mép giấy. Đợi người bên cạnh đọc thêm một lúc rồi ngả lưng vào ghế, ông mới lật sang trang kế.
+Minh đổi tay cầm sách, để cuốn sách hơi chếch về phía người đàn ông bên cạnh. Đợi đến khi người ấy ngả lưng vào ghế, Minh mới lật sang trang tiếp theo.
 
-Qua những trang sau, Minh cầm sách hơi lệch khỏi người. Người đàn ông thỉnh thoảng nhìn lên bảng báo trạm rồi lại tiếp tục đọc. Có lần Minh vừa nhấc tay, người ấy hơi nhích về phía trước, bàn tay ông dừng ở lề sách thêm một lúc trước khi chuyển trang.
+Cứ thế, qua vài trạm dừng, hai người cùng đọc một cuốn sách mà chẳng nói với nhau câu nào. Thỉnh thoảng Minh đọc xong trước, Minh chỉ việc giữ nguyên trang sách thêm một lúc.
 
-Tàu qua thêm mấy trạm nữa. Đến khi loa báo sắp đến trạm của mình, người đàn ông mới nhìn lên, cúi xuống xách túi đồ rồi đứng dậy chờ gần cửa. Khi tàu dừng, người ấy theo dòng hành khách bước xuống sân ga. Minh thu sách về giữa đùi.
+Mãi đến khi loa thông báo trạm dừng tiếp theo, người đàn ông mới cúi xuống xách túi đồ, đứng dậy đi về phía cửa tàu. Minh lúc này mới thu cuốn sách về phía mình và tiếp tục đọc.
 
-Khoảng năm phút sau, một nhân viên bước vào từ đầu toa để kiểm tra vé ngẫu nhiên. Anh đi dọc lối đi rồi dừng lại ở chỗ người phụ nữ ngồi chếch phía trước Minh. Chị lấy ví trong túi xách, tìm qua các ngăn một hồi, nhưng vẫn không tìm thấy.
+Khoảng năm phút sau, một nhân viên của nhà ga bước vào toa để kiểm tra vé ngẫu nhiên. Anh đi dọc theo lối đi giữa toa tàu, lần lượt kiểm tra vé của một vài hành khách rồi dừng lại trước một người phụ nữ ngồi chếch phía đối diện Minh.
 
-“Chờ tôi một chút nhé.”
+Người phụ nữ lấy chiếc ví trong túi xách ra, lục tìm qua các ngăn một hồi mà vẫn không thấy vé đâu.
 
-Anh nhân viên gật đầu, đứng đợi. Anh giữ vẻ mặt nghiêm nghị, không thúc giục nhưng cũng không có ý định rời đi.
+“Anh chờ tôi một chút nhé.”
 
-Chị kéo khóa ngăn ngoài của túi, đưa tay vào tìm rồi lại mở chiếc ví vừa kiểm tra. Chị nhìn lên một thoáng, ngón tay lật nhanh những tấm thẻ trong ví.
+Anh nhân viên gật đầu. Người phụ nữ lại cúi xuống lục lọi trong túi xách, hết ngăn này đến ngăn khác, một lúc sau lại lấy chiếc ví ban nãy ra kiểm tra.
 
 “Tôi nhớ là cất ở đây mà…”
 
-“Nếu chị không tìm thấy thì tôi phải buộc mời chị mua lại vé.”
+“Nếu chị không tìm thấy vé thì tôi phải mời chị mua lại vé.”
 
 “Tôi vừa dùng vé để vào ga mà. Anh chờ tôi tìm thêm một chút được không?”
 
 “Tôi đã chờ chị được một lúc rồi.”
 
-Chị khựng lại, khuôn mặt hơi lúng túng, rồi cúi xuống kiểm tra chiếc ví thêm lần nữa.
+Người phụ nữ có vẻ hơi cuống, những ngón tay lật qua lật lại mấy tấm thẻ trong ví.
 
-Minh nhìn sang một thoáng, rồi khép lại sách, lấy vé trong túi áo.
+Minh đưa mắt nhìn sang phía hai người một thoáng rồi khép cuốn sách lại, lấy tấm vé trong túi áo ra.
 
-“Xin lỗi anh, lúc vào ga tôi phải quét mã mấy lần mới qua được. Anh xem giúp vé tôi có vấn đề gì không?”
+“Xin lỗi anh, lúc vào ga tôi phải quét mã mấy lần mới qua được. Anh xem giúp tôi tấm vé này có vấn đề gì không?”
 
-Người nhân viên quay sang nhận lấy tấm vé. Sau khi kiểm tra, anh xác nhận mã vẫn bình thường. Minh hỏi thêm vài câu về việc quét mã khi ra ga, người nhân viên lần lượt giải đáp.
+Anh nhân viên quay sang nhận lấy tấm vé của Minh, đưa vào máy kiểm tra.
 
-Trong lúc hai người trao đổi, người phụ nữ cất chiếc ví, kéo khóa túi xách rồi ngả lưng vào ghế. Sau một thoáng, chị đưa tay kiểm tra áo khoác, sờ túi bên phải rồi chuyển sang bên trái. Ngón tay chạm phải mép giấy, chị vội rút tờ vé ra, mở ra xem.
+“Vé của anh vẫn bình thường ạ.”
 
-Vừa lúc người nhân viên trả lại vé cho Minh, chị quay đầu gọi:
+“Vậy lúc ra ga tôi vẫn dùng mã này để quét phải không?”
 
-“Anh ơi.”
+“Vâng, anh cứ quét như lúc vào ga là được.”
 
-Minh cất vé vào túi áo, mở sách, tìm lại dòng đang đọc dở.
+Trong lúc Minh hỏi thêm anh nhân viên vài câu về việc quét mã, người phụ nữ đã cất chiếc ví trở lại vào túi xách rồi ngả lưng vào ghế. Ngồi được một lúc, chị chợt đưa tay sờ vào hai bên túi áo khoác của mình.
 
-Khoảng mười phút sau, đến trạm cuối, Minh cất sách vào cặp rồi xuống tàu. Trên đường về, ông ghé cửa hàng tiện lợi mua một phần thức ăn chế biến sẵn, về đến nhà khi trời đã gần tối.
+“Đây rồi!”
 
-Minh mở cửa, đưa tay bật đèn, treo chìa khóa lên móc khóa gần cửa. Ông bước vào, tháo giày rồi đặt cặp cạnh tủ.
+Chị vội lấy tấm vé trong túi áo ra, mở ra xem rồi quay sang gọi anh nhân viên.
 
-Minh mang phần thức ăn vừa mua vào bếp, đặt lên bàn bếp rồi đi vào phòng khách. Rồi kéo chiếc ghế bên bàn ăn ra, đặt điện thoại xuống mặt bàn.
+“Anh ơi, tôi tìm thấy vé rồi.”
 
-Ngón tay Minh khẽ gõ lên mặt kính như một thói quen. Một tiếng gõ nhẹ, hai tiếng rồi lại ba tiếng. Minh đứng yên, không còn tiếng ghế ngừng xê dịch, không còn ánh mắt nào nhìn về, chỉ còn căn nhà chìm trong yên lặng. Bàn tay Minh vẫn dừng trên mặt bàn. Sau vài giây, ông vô thức rút tay về.
+Vừa lúc ấy, Minh cũng nhận lại tấm vé của mình. Minh cất vé vào túi áo, mở cuốn sách ra tìm lại dòng đang đọc dở.
+
+Khoảng mười phút sau, tàu đến trạm cuối. Minh cất sách vào cặp rồi cùng những hành khách còn lại bước xuống sân ga. Trên đường về nhà, Minh ghé qua một cửa hàng tiện lợi mua một phần thức ăn chế biến sẵn cho bữa tối.
+
+Lúc về đến nhà thì trời cũng đã gần tối.
+
+Minh mở cửa, đưa tay bật đèn rồi treo chìa khóa lên chiếc móc gần cửa ra vào. Sau khi tháo giày và đặt cặp cạnh tủ, Minh mang phần thức ăn vừa mua vào bếp.
+
+Minh kéo chiếc ghế bên bàn ăn ra, lấy điện thoại trong túi áo đặt lên mặt bàn. Ngón tay Minh khẽ gõ lên mặt kính của chiếc điện thoại như một thói quen. Một tiếng gõ nhẹ, hai tiếng rồi lại ba tiếng.
+
+Minh đứng yên, không còn tiếng ghế ngừng xê dịch, không còn ánh mắt nào nhìn về, chỉ còn căn nhà chìm trong yên lặng. Bàn tay Minh vẫn dừng trên mặt bàn. Sau vài giây, Minh vô thức rút tay về.
