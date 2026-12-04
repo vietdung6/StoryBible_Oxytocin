@@ -20,7 +20,7 @@ Vị giáo sư nhìn quanh giảng đường một thoáng, có vài cái lắc 
 
 "Nếu các em nghĩ như vậy, thì các em đang đánh giá bộ não con người quá thấp."
 
-Minh quay người về phía bảng, cầm lấy viên phấn và vẽ một hình minh họa đơn giản về bộ não.
+Minh quay người về phía bảng, cầm lấy viên phấn. Trên bảng hiện ra hai hình đơn giản: một điểm nằm sâu bên trong, một vùng trải rộng hơn ở phía trước.
 
 "Oxytocin không ra lệnh cho não: hãy tin người này."
 
@@ -38,7 +38,7 @@ Một nam sinh ngồi ở hàng ghế giữa giơ tay lên. Minh ngừng giảng
 
 "Câu hỏi hay. Nhưng em đang nhầm giữa việc hạ vũ khí và bắt tay."
 
-Minh ra hiệu cho cậu sinh viên ngồi xuống rồi quay lại hình vẽ trên bảng, dùng đầu viên phấn chỉ vào một vùng nằm sâu bên trong hình vẽ bộ não.
+Minh ra hiệu cho cậu sinh viên ngồi xuống rồi quay lại hình vẽ trên bảng, dùng đầu viên phấn chỉ vào điểm nằm sâu bên trong.
 
 "Ngay cả khi phản ứng sợ hãi hay phòng vệ giảm xuống, điều đó cũng chỉ có nghĩa là các em bớt nhìn người đối diện như một mối đe dọa."
 
@@ -46,7 +46,7 @@ Minh ngừng lại một thoáng.
 
 "Hạ vũ khí không có nghĩa là các em đã quyết định tin họ."
 
-Vị giáo sư vạch thêm một đường nối về phía trước của bộ não.
+Vị giáo sư vạch thêm một đường nối sang vùng phía trước.
 
 "Còn từ đó có đi đến niềm tin hay không thì chưa chắc. Bởi vì đôi khi bớt đề phòng chỉ làm thay đổi cách em nhìn người đối diện. Nó không tự cho các em lý do để tin họ."
 
@@ -112,7 +112,7 @@ Cả giảng đường lại bật cười.
 
 Trong lúc Minh thong thả bước trở về bục giảng, một vài sinh viên ngồi gần cậu nam sinh ban nãy vẫn còn quay sang trêu chọc cậu.
 
-Minh đặt chiếc micro xuống bàn, cầm viên phấn lên rồi viết thêm một dòng chữ ngay bên cạnh hình vẽ bộ não lúc nãy.
+Minh đặt chiếc micro xuống bàn, cầm viên phấn lên rồi viết thêm một dòng chữ ngay bên cạnh hình vẽ lúc nãy.
 
 **Nguyên lý bộc lộ tương hỗ.**
 
