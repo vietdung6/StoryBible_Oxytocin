@@ -118,7 +118,7 @@ Minh đặt chiếc micro xuống bàn, cầm viên phấn lên rồi viết th�
 
 Vị giáo sư phủi nhẹ bụi phấn trên đầu ngón tay, liếc xuống cậu sinh viên ban nãy.
 
-"Em hỏng máy tính, nhớ đừng mê dopamine quá nhé."
+"Máy tính nhớ sửa trước buổi học tiếp theo nhé."
 
 Cậu sinh viên ngượng ngùng úp mặt xuống quyển vở giữa tiếng cười của cả giảng đường.
 
