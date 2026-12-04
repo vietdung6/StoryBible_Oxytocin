@@ -1,6 +1,6 @@
-Tiếng chuông cửa vang lên khi Minh vẫn còn đứng cạnh bàn. Ông nhìn về phía cửa. Chuông reo thêm lần nữa. Minh bước ra mở cửa.
+Tiếng chuông cửa vang lên khi Minh vẫn còn đứng cạnh bàn. Minh nhìn về phía cửa. Chuông reo thêm lần nữa, Minh mới bước ra mở cửa.
 
-Người phụ nữ đứng ngoài đã ngoài bốn mươi. Mái tóc cắt ngắn hơn ký ức của Minh, màu tóc vàng óng ngày nào đã nhạt đi, lác đác vài sợi xỉn màu ở thái dương. Tay phải cầm một túi giấy, bên vai trái đeo một túi xách nhỏ màu đen.
+Người phụ nữ đứng ngoài đã ngoài bốn mươi. Mái tóc cắt ngắn hơn trong ký ức của Minh, màu tóc vàng óng ngày nào đã nhạt đi, lác đác vài sợi xỉn màu ở thái dương. Tay phải cô cầm một túi giấy, bên vai trái đeo một chiếc túi xách nhỏ màu đen.
 
 Vừa thấy Minh, người phụ nữ nhướng mày.
 
@@ -42,11 +42,17 @@ Minh khẽ gật đầu.
 
 “Cảm ơn.”
 
-Cô cười, rồi kéo túi giấy lại gần, lấy ra vài quả quýt.
+“Bà sang đây làm gì đấy?”
+
+Cô hơi ngả người ra sau, nhướng mày nhìn Minh.
+
+“Qua thăm bạn học cũ không được à?”
+
+Vừa nói, cô vừa kéo túi giấy về phía mình, lấy ra vài quả quýt.
 
 “Mua cho ông ít quýt này, ngon lắm đấy. Nhìn mặt ông là biết cả tuần chả ăn nổi miếng trái cây nào.”
 
-Cô bóc một quả, chia cho Minh vài múi rồi cầm theo túi giấy vào bếp, tiện tay bỏ vỏ quýt vào thùng rác. Vừa mở thùng rác, cô bắt gặp mấy vỏ hộp thức ăn đã dùng bên trong.
+Cô bóc một quả, chia cho Minh vài múi rồi cầm theo túi giấy vào bếp. Vừa mở nắp thùng rác để bỏ vỏ quýt, cô bắt gặp mấy vỏ hộp thức ăn đã dùng bên trong.
 
 “Tôi nghĩ ông nên tìm ai đó về nấu ăn cho thì hơn.”
 
@@ -54,21 +60,19 @@ Minh nhìn sang.
 
 “Bà có ai để giới thiệu à?”
 
-Cô bật cười, không trả lời. Đóng nắp thùng rác, rồi mở tủ lạnh để cất số quýt còn lại.
-
-Chợt cô nhìn sang bàn bếp bên cạnh, thấy hộp thức ăn mà Minh mua vẫn còn nguyên.
+Cô bật cười, không trả lời. Sau khi đóng nắp thùng rác, cô mở tủ lạnh để cất số quýt còn lại. Chợt nhìn sang bàn bếp bên cạnh, cô thấy hộp thức ăn mà Minh mua vẫn còn nguyên.
 
 “Ông chưa ăn tối à?”
 
 “Chuẩn bị, nhưng mà có người nào đó bấm chuông nên chưa kịp.”
 
-Cô nhìn phần thức ăn, rồi quay sang Minh.
+Cô cầm hộp thức ăn lên xem thử bên trong có những gì, hơi nhăn mặt rồi đậy nắp lại.
 
 “Vậy để người nào đó nấu cho ông một bữa. Tầm tuổi này rồi, ăn mãi mấy thứ đồ hộp đó không tốt đâu.”
 
 Cô cất phần thức ăn mua sẵn vào tủ lạnh, rồi bắt đầu chuẩn bị bữa tối. Minh vào bếp phụ vài việc lặt vặt.
 
-Một lúc sau, hai người ngồi xuống bàn ăn. Vừa ăn vừa trò chuyện.
+Một lúc sau, hai người ngồi xuống bàn ăn, vừa ăn vừa trò chuyện.
 
 “Tuần sau ông có đi không?”
 
@@ -96,23 +100,21 @@ Cô bật cười.
 
 “Rồi, rồi. Giáo sư Minh lúc nào cũng đúng giờ.”
 
-Ăn xong, Minh mang bát đĩa vào bếp.
-
-Khi trở lại, ông thấy cô đang lục tìm thứ gì đó trong túi xách.
+Ăn xong, Minh mang bát đĩa vào bếp. Khi trở lại, Minh thấy cô đang lục tìm thứ gì đó trong túi xách.
 
 “À, suýt thì quên.”
 
-Phong bì được đặt xuống giữa bàn.
+Cô lấy ra một chiếc phong bì, đặt xuống giữa bàn.
 
 “Dọn lại đồ ở nhà mẹ tôi, tìm được cái này.”
 
-Cô rút ra một tấm ảnh cũ. Minh nhìn xuống.
+Cô rút ra một tấm ảnh cũ. Minh nhìn xuống. Đó là tấm ảnh chụp tập thể lớp mười của hai người.
 
 Hơn ba mươi học sinh chen nhau giữa sân trường...
 
 Ở gần giữa khung hình, cô của tuổi mười sáu hơi nghiêng về phía Minh, nụ cười rạng rỡ chiếm trọn gương mặt, hai tay giơ hình chữ V. Còn Minh bên cạnh đứng thẳng, nét mặt nghiêm nghị, hai tay đút trong túi quần.
 
-Cô nhìn tấm ảnh, chỉ vào Minh trong ảnh, rồi nhìn vào biểu cảm Minh và bật cười.
+Cô chỉ vào Minh trong ảnh, rồi ngẩng lên nhìn vẻ mặt của Minh lúc này và bật cười.
 
 “Trời ơi.”
 
@@ -122,6 +124,8 @@ Minh liếc sang.
 
 “Bây giờ khác à?”
 
+Cô ngẩng lên, hơi nghiêng đầu ngắm nghía khuôn mặt Minh một lúc, ra chiều cân nhắc.
+
 “Bây giờ biết giả vờ thân thiện hơn.”
 
 Minh nhìn cô.
@@ -130,15 +134,13 @@ Minh nhìn cô.
 
 “Không có chi.”
 
-Cô kéo tấm ảnh về phía mình một chút. Nụ cười trên môi dịu xuống. Cô lướt qua nhiều bạn học khác, kể về cuộc sống của họ hiện tại, cũng như những kỉ niệm đáng nhớ. Minh phần lớn chỉ lắng nghe.
+Cô kéo tấm ảnh về phía mình một chút. Nụ cười trên môi dịu xuống. Cô lần lượt chỉ vào những người bạn trong ảnh, kể cho Minh nghe về cuộc sống hiện tại của họ, đôi lúc lại nhắc đến vài kỉ niệm hồi còn đi học. Minh phần lớn chỉ lắng nghe.
 
-Rồi lúc sau, ánh mắt cô lướt đến phiên bản tuổi mười sáu của mình.
+Một lúc sau, ánh mắt cô lại dừng ở phiên bản tuổi mười sáu của mình.
 
-“Hồi đó yêu nhau giấu giếm mà vui ghê…” Rồi cô kể tiếp kỉ niệm giữa hai người.
+“Hồi đó yêu nhau giấu giếm mà vui ghê…”
 
 Minh không đáp.
-
-Người phụ nữ vẫn nhìn tấm ảnh.
 
 “Trong trường gặp nhau mà cứ làm như chẳng quen.”
 
@@ -152,7 +154,7 @@ Cô quay sang.
 
 “Ê nha.”
 
-Cô nhìn ông vài giây rồi bật cười.
+Cô nhìn Minh vài giây rồi bật cười.
 
 “Bao nhiêu năm vẫn cái kiểu nói khó ưa ấy.”
 
@@ -176,7 +178,7 @@ Cô giữ tấm ảnh thêm một lúc, khóe miệng vẫn còn nụ cười nh
 
 Cô đặt tấm ảnh xuống bàn.
 
-Hai người chuyển sang vài câu chuyện vụn vặt khác. Minh phần lớn chỉ nghe, thỉnh thoảng đáp lại một câu. Gần mười giờ, cô nhìn đồng hồ rồi đứng dậy.
+Hai người chuyển sang vài câu chuyện vụn vặt khác. Gần mười giờ, cô nhìn đồng hồ rồi đứng dậy.
 
 “Thôi, tôi về đây. Trễ rồi.”
 
@@ -206,23 +208,25 @@ Cô mở cửa, quay lại giơ tay.
 
 “Ngủ sớm đi, giáo sư. Tạm biệt.”
 
-Minh khép cửa sau lưng cô. Tiếng bước chân ngoài cửa dần xa dần.
+Cô vừa đi được vài bước đã quay lại vẫy tay thêm lần nữa.
+
+Minh khép cửa sau lưng cô. Tiếng bước chân ngoài cửa cũng dần xa.
 
 Hai chiếc cốc vẫn còn trên bàn. Một chiếc đã cạn, chiếc còn lại chỉ vơi một nửa. Ở giữa chúng là tấm ảnh cũ. Minh đứng nhìn một lúc rồi cầm nó lên, mang vào phòng làm việc.
 
-Ông đặt tấm ảnh xuống khoảng trống giữa chồng giáo trình và chiếc đèn bàn. Ánh sáng vàng phủ lên lớp giấy đã ngả màu, làm những gương mặt tuổi mười sáu hiện ra rõ hơn.
+Minh đặt tấm ảnh xuống khoảng trống giữa chồng giáo trình và chiếc đèn bàn. Ánh sáng vàng phủ lên lớp giấy đã ngả màu, làm những gương mặt tuổi mười sáu hiện ra rõ hơn.
 
-Nụ cười của cô gần như không thay đổi chút nào trong ký ức ông.
+Nụ cười của cô gần như không thay đổi chút nào trong ký ức của Minh.
 
-“Hồi đó yêu nhau giấu giếm mà vui ghê…”
+*“Hồi đó yêu nhau giấu giếm mà vui ghê…”*
 
 Minh nhìn cô.
 
 Có lẽ đó là kí ức mà cô ấy thật sự nhớ. Một mối tình đầu. Vụng về, bí mật, và đủ đẹp để hơn hai mươi năm sau vẫn có thể nhắc lại bằng một nụ cười.
 
-Minh thì nhớ khác. Không hoàn toàn khác. Chỉ là có những chuyện cô từng nghĩ là tình cờ, Minh biết chúng không phải. Có những khoảnh khắc cô ấy tưởng đã tự nhiên xảy ra. Minh biết mình đã đẩy chúng đến gần hơn một chút. Khi ấy, ông gọi đó là tò mò. Sau này, Minh không còn dùng từ đó nữa.
+Minh thì nhớ khác. Không hoàn toàn khác. Chỉ là có những chuyện cô từng nghĩ là tình cờ, Minh biết chúng không phải. Có những khoảnh khắc cô ấy tưởng đã tự nhiên xảy ra. Minh biết mình đã đẩy chúng đến gần hơn một chút. Khi ấy, Minh gọi đó là tò mò. Sau này, Minh không còn dùng từ đó nữa.
 
-Ngón tay ông dừng trên mép tấm ảnh.
+Ngón tay Minh dừng trên mép tấm ảnh.
 
 Cô gái tuổi mười sáu vẫn cười với ống kính. Minh nhìn thêm vài giây. Rồi ánh mắt dịch sang bên cạnh, qua những gương mặt quen thuộc chen nhau ở phía sau.
 
