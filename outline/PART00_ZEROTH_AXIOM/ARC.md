@@ -17,8 +17,6 @@ Từ bức ảnh lớp mười, câu chuyện trở về tuần cuối cùng tr�
 
 **Ý nghĩa:** Cho độc giả thấy Minh thích nghiên cứu con người, có phần hơi xa cách, và gợi câu hỏi: Điều gì đã khiến một cậu bé trở thành người như vậy?
 
-Arc00 là lát cắt khi những đặc điểm này đã hình thành, không phải câu chuyện về lần đầu Minh nghiên cứu con người. Đây là phần mở đầu của một trường thiên tiểu thuyết; nguồn gốc những đặc điểm ấy sẽ được hé mở dần về sau.
-
 ## Ep00 — CONSTANT
 
 ### Buổi giảng tại LUCN
