@@ -2,13 +2,22 @@
 
 **Dàn ý nháp · Part 00 — THE ZEROTH AXIOM**
 
-**Thời gian:** Tuần cuối cùng, trước khi nhập học.
+**Thời gian:** Ep00 diễn ra ở tương lai, khi Minh đã ở tuổi trung niên. Ep01–04 là lát cắt tuần cuối cùng trước khi nhập học.
 
 ## Nội dung chính
 
 Ở tuổi trung niên, Vũ Nhật Minh đã trở thành một giáo sư tại LUCN. Trong một buổi giảng, ông khiến cả giảng đường kinh ngạc bằng một màn thao túng tâm lý ngay trước mắt sinh viên. Thế nhưng, đằng sau hình ảnh một giáo sư tài giỏi là cuộc sống riêng khá cô độc. Cuộc viếng thăm của một người phụ nữ từng có quan hệ tình cảm với Minh, cùng bức ảnh lớp mười cô mang đến, gợi lại những chuyện xảy ra hơn hai mươi năm trước.
 
-Câu chuyện quay về những ngày Minh chuẩn bị bước vào lớp 10. Sống một mình và ít giao tiếp, cậu dành nhiều thời gian đọc sách, ghi chép và quan sát những người xung quanh. Một tuần trước ngày nhập học, Minh bắt đầu tiến hành một chuỗi thí nghiệm tâm lý. Qua nhiều lần thử nghiệm và điều chỉnh, cậu dần thu được những kết quả đáng chú ý. Arc khép lại khi Minh bước vào lớp 10A01 tại Laccovia High School, bắt đầu năm học cấp ba của mình.
+Từ bức ảnh lớp mười, câu chuyện trở về tuần cuối cùng trước khi Minh nhập học. Sống một mình và ít giao tiếp, cậu dành nhiều thời gian đọc sách, ghi chép và quan sát những người xung quanh. Việc nghiên cứu hành vi con người đã là một phần trong cuộc sống của Minh từ trước. Trong tuần này, độc giả theo chân cậu qua một số thử nghiệm và những sinh hoạt thường ngày. Arc khép lại khi Minh bước vào lớp 10A01 tại Laccovia High School, bắt đầu năm học cấp ba của mình.
+
+## Dụng ý nghệ thuật / Mục đích
+
+- **Ep00:** Gợi tò mò về quá khứ và giới thiệu sơ nét về nhân vật chính.
+- **Ep01–04:** Hé mở một vài chi tiết về cuộc đời và quá khứ của Minh.
+
+**Ý nghĩa:** Cho độc giả thấy Minh thích nghiên cứu con người, có phần hơi xa cách, và gợi câu hỏi: Điều gì đã khiến một cậu bé trở thành người như vậy?
+
+Arc00 là lát cắt khi những đặc điểm này đã hình thành, không phải câu chuyện về lần đầu Minh nghiên cứu con người. Đây là phần mở đầu của một trường thiên tiểu thuyết; nguồn gốc những đặc điểm ấy sẽ được hé mở dần về sau.
 
 ## Ep00 — CONSTANT
 
