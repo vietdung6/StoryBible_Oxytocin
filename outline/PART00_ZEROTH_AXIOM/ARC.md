@@ -10,13 +10,6 @@
 
 Từ bức ảnh lớp mười, câu chuyện trở về tuần cuối cùng trước khi Minh nhập học. Sống một mình và ít giao tiếp, cậu dành nhiều thời gian đọc sách, ghi chép và quan sát những người xung quanh. Việc nghiên cứu hành vi con người đã là một phần trong cuộc sống của Minh từ trước. Trong tuần này, độc giả theo chân cậu qua một số thử nghiệm và những sinh hoạt thường ngày. Arc khép lại khi Minh bước vào lớp 10A01 tại Laccovia High School, bắt đầu năm học cấp ba của mình.
 
-## Dụng ý nghệ thuật / Mục đích
-
-- **Ep00:** Gợi tò mò về quá khứ và giới thiệu sơ nét về nhân vật chính.
-- **Ep01–04:** Hé mở một vài chi tiết về cuộc đời và quá khứ của Minh.
-
-**Ý nghĩa:** Cho độc giả thấy Minh thích nghiên cứu con người, có phần hơi xa cách, và gợi câu hỏi: Điều gì đã khiến một cậu bé trở thành người như vậy?
-
 ## Ep00 — CONSTANT
 
 ### Buổi giảng tại LUCN
