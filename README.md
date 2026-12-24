@@ -1,5 +1,7 @@
 # OXYTOCIN
 
+**[Đọc truyện](story/)**
+
 Repository dùng để quản lý bản thảo, dàn ý, nhân vật, thế giới và các tài liệu phát triển của **OXYTOCIN**.
 
 ## Cấu trúc truyện
@@ -18,6 +20,7 @@ Sau khi một **Arc** hoàn chỉnh, toàn bộ Arc mới được đọc lại 
 ├─ HISTORY.md
 ├─ STYLE.md
 │
+├─ story/
 ├─ draft/
 ├─ outline/
 │  └─ SERIES.md
@@ -36,6 +39,10 @@ Sau khi một **Arc** hoàn chỉnh, toàn bộ Arc mới được đọc lại 
 ```
 
 ## Nội dung từng thư mục
+
+### `story/`
+
+[Mục lục truyện](story/) dẫn đến từng chương chính thức, xếp theo phần và thứ tự đọc.
 
 ### `draft/`
 
@@ -125,4 +132,4 @@ Quy tắc văn phong và cách viết bản thảo.
 4. Mở các hồ sơ nhân vật hoặc world cần thiết.
 5. Viết và hoàn thiện Ep trong `draft/`.
 6. Hoàn thiện toàn bộ Arc.
-7. Chia Arc thành Chapter sau cùng.
+7. Chia Arc thành các chương, lưu bản chính thức trong `story/` và cập nhật [mục lục](story/README.md).
